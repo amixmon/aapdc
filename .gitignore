@@ -1,0 +1,42 @@
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.env.local
+frontend/.env.*.local
+backend/.venv/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.env
+backend/*.db
+backend/media/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# Local credentials and production data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+backend/*.db-*
+backend/*.sqlite*
+backend/import_artifacts/
+
+# Separate document-converter project
+/doc-insight/
+/doc-insight.zip
+/deploy-converter.sh
+
+# Presentation outputs and source reports
+/.ppt-build/
+/.ppt-extend/
+/Banklytics_*_Presentation/
+/*.pptx
+/*.ndjson
+/*.docx
+*.tsbuildinfo

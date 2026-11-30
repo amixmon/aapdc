@@ -1,0 +1,1 @@
+"""Banklytics backend application package."""
